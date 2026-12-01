@@ -1,0 +1,8 @@
+2026-12-01 18:51:06,342 ERROR Failed on Lagos_pry_school.gpkg: CRS mismatch: Lagos_pry_school.gpkg is EPSG:4326, expected EPSG:32631
+2026-12-01 18:51:09,009 INFO Clipped Lagos_roads.gpkg
+2026-12-01 18:51:09,214 INFO Clipped Lagos_wards.gpkg
+2026-12-01 18:51:09,223 INFO Finished 3 files in 3.0 seconds
+2026-12-01 18:56:29,214 ERROR Failed on Lagos_pry_school.gpkg: CRS mismatch: Lagos_pry_school.gpkg is EPSG:4326, expected EPSG:32631
+2026-12-01 18:56:29,219 INFO Skipping Lagos_roads.gpkg, output already exists
+2026-12-01 18:56:29,220 INFO Skipping Lagos_wards.gpkg, output already exists
+2026-12-01 18:56:29,226 INFO Finished 3 files in 0.1 seconds
