@@ -34,9 +34,6 @@ def clip_to_boundary(gpkg_path):
   clipped = gpd.clip(gdf, CLIPPED_BOUNDARY)
   return clipped
 
-    # clipped = clipped.to_crs(WORKING_CRS)
-    # layers.to_crs(epsg=WORKING_CRS, inplace=True)
-
 def process_one(gpkg_path):
   out_path = OUTPUT_FOLDER / f"{gpkg_path.stem}_clipped.gpkg"
   if out_path.exists() and not OVERWRITE:
