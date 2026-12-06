@@ -20,18 +20,20 @@ What is the percentage of children between age 5 to 9 living within 500m from a 
 
 ## Inputs
 
-| File | Source | Notes ||
-| Wards | Grid3 | Wards already exported to cover only Shomolu LGA ||
-| Schools | Grid3 | Schools already exported to cover only Shomolu LGA ||
-| Modelled gridded population estimates for Nigeria v3.0 | Grid3 | Use of two raster for male and female age 5 - 9 ||
+| File                                                   | Source | Notes                                              |
+| ------------------------------------------------------ | ------ | -------------------------------------------------- |
+| Wards                                                  | Grid3  | Wards already exported to cover only Shomolu LGA   |
+| Schools                                                | Grid3  | Schools already exported to cover only Shomolu LGA |
+| Modelled gridded population estimates for Nigeria v3.0 | Grid3  | Use of two raster for male and female age 5 - 9    |
 
 ## Outputs
 
-| File | What it holds|
-| my_pipeline.log | keeps log of all info, warnings and errors |
-| shomolu_ward_indicators.csv | csv file showing all relevant indicators to answer question |
-| shomolu_ward_indicators.gpkg | wards geopackage file showing relevant indicators in attribute table |
-| school_reach_map.png | output map showing the percentage of population within reach in each ward |
+| File                         | What it holds                                                             |
+| ---------------------------- | ------------------------------------------------------------------------- |
+| my_pipeline.log              | keeps log of all info, warnings and errors                                |
+| shomolu_ward_indicators.csv  | csv file showing all relevant indicators to answer question               |
+| shomolu_ward_indicators.gpkg | wards geopackage file showing relevant indicators in attribute table      |
+| school_reach_map.png         | output map showing the percentage of population within reach in each ward |
 
 ## Findings
 
