@@ -1,7 +1,7 @@
 """Month 3 pipeline: from raw data to an analysis-ready ward dataset.
 
 Run from the root of your repository:
-    uv run month-03/week-14/pipeline.py
+    uv run month-03/week-14/my_pipeline.py
 """
 import logging
 import time
