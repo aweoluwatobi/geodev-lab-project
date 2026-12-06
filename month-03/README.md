@@ -37,7 +37,7 @@ What is the percentage of children between age 5 to 9 living within 500m from a 
 
 ## Findings
 
-- Out of 16 wards, only 3 wards did not have complete coverage according to the result output.
+- Out of 16 wards, only 3 wards did not have complete coverage according to the result.
 
 ## Limitations
 
