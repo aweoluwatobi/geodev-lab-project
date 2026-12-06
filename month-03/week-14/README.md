@@ -2,13 +2,16 @@
 
 ## What this folder contains
 
-- my_wards_tools.py: The script for all tools required for pipeline.
-- my_pipeline.py: main pipeline showing workflow in answering research question. It will load layers, prepare the layers, analyze the data, perform check and then export outputs.
+- wards_tools.py: Reusable functions for the Month 3 pipeline (Reference build)
+- pipeline.py: moves from raw data to an analysis-ready ward dataset (Reference build)
+- my_wards_tools.py: The script for all resuable functions required for my pipeline.
+- my_pipeline.py: main pipeline showing workflow in answering research question. It will load layers, prepare the layers, analyze the data, perform checks and then export outputs.
 
 ## How to run it
 
 From the repository root:
 
+- uv run month-03/week-14/pipeline.py
 - uv run month-03/week-14/my_pipeline.py
 
 ## What I found
