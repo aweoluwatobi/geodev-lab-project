@@ -1,0 +1,7 @@
+2026-12-06 23:55:12,700 INFO Loaded 16 wards, 112 schools rows
+2026-12-06 23:55:12,710 INFO Reprojected everything to EPSG:32631
+2026-12-06 23:55:12,836 INFO Analysis complete
+2026-12-06 23:55:12,837 WARNING Population not recorded for some unreached areas
+2026-12-06 23:55:12,838 INFO Checked passed: every percentage is between 0 and 100
+2026-12-06 23:55:13,623 INFO Wrote outputs to month-03\week-14\outputs
+2026-12-06 23:55:13,624 INFO Pipeline finished in 1.1 seconds
